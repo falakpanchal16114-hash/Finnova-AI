@@ -17,7 +17,7 @@ Run the backend and frontend in **two separate VS Code terminals**. Keep both te
 In the first terminal, go to the backend folder:
 
 ```powershell
-cd "C:\Users\Saumy Yash\Downloads\Finnova-AI-main\Finnova-AI-main\backend"
+cd backend
 ```
 
 One-time setup (skip if `backend/.venv` and its packages are already installed):
@@ -53,7 +53,7 @@ The terminal should show Flask running on `http://127.0.0.1:5001`. Tables are cr
 Open a second terminal and go to the project root (the folder containing `package.json`):
 
 ```powershell
-cd "C:\Users\Saumy Yash\Downloads\Finnova-AI-main\Finnova-AI-main"
+cd ..
 npm.cmd install
 npm.cmd run dev -- --host 127.0.0.1 --port 5174
 ```
